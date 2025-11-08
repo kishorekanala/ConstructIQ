@@ -1,0 +1,45 @@
+# Floor Plan Language (FPL) Specification
+# All measurements are in meters
+# Plot size: 30 feet x 40 feet (9.144m x 12.192m)
+
+plot_dimensions:
+  north_side: 9.144  # Length of north side in meters (30 feet)
+  south_side: 9.144  # Length of south side in meters (30 feet)
+  west_side: 12.192  # Length of west side in meters (40 feet)
+  east_side: 12.192  # Length of east side in meters (40 feet)
+
+gates:
+  width:
+    north_east: 0.0      # no gate
+    south_east: 0.0      # no gate
+    north_west: 0.0      # no gate
+    south_west: 0.0      # no gate
+    north_middle: 0.0    # no gate
+    south_middle: 0.0    # no gate
+    west_middle: 3.0     # 3 meters wide gate
+    east_middle: 0.0     # no gate
+
+compound_wall:
+  thickness:
+    north_side: 0.1524   # 6 inches
+    south_side: 0.1524   # 6 inches
+    west_side: 0.1524    # 6 inches
+    east_side: 0.1524    # 6 inches
+  offset_from_plot:      # Distance between plot boundary and compound wall
+    north_side: 0.0     # No offset
+    south_side: 0.0     # No offset
+    west_side: 0.0      # No offset
+    east_side: 0.0      # No offset
+
+offsets:  # Building setback distances from compound wall
+  north_side: 0.9144   # [OS-N] North setback (3 feet)
+  south_side: 0.9144   # [OS-S] South setback (3 feet)
+  west_side: 2.524     # [OS-W] West setback (5 feet)
+  east_side: 0.9144    # [OS-E] East setback (3 feet)
+
+outer_wall:
+  thickness:
+    north_side: 0.230    # 9 inches
+    south_side: 0.230    # 9 inches
+    west_side: 0.230     # 9 inches
+    east_side: 0.230     # 9 inches
